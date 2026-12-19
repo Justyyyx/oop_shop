@@ -1,0 +1,14 @@
+build/
+out/
+bin/
+obj/
+*.o
+*.obj
+*.exe
+*.out
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+Thumbs.db
+Desktop.ini
